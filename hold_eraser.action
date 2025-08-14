@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ActionCollection version="2" name="Scripts">
+  <Actions category="Scripts">
+    <text>My Scripts</text>
+    <Action name="hold_eraser">
+      <icon></icon>
+      <text>Hold Eraser</text>
+      <whatsThis>Hold a key to erase; release to restore brush.</whatsThis>
+      <toolTip>Hold Eraser</toolTip>
+      <iconText>Hold Eraser</iconText>
+      <!-- enable only when an image is open and the active node is an editable paint device -->
+      <activationFlags>10001</activationFlags>        <!-- ACTIVE_IMAGE + ACTIVE_DEVICE -->
+      <activationConditions>10</activationConditions>  <!-- ACTIVE_NODE_EDITABLE_PAINT_DEVICE -->
+      <!-- pick any default shortcut; user can rebind in Krita -->
+      <shortcut>Shift+E</shortcut>
+      <isCheckable>false</isCheckable>
+      <statusTip>Hold a key to erase; release to restore brush.</statusTip>
+    </Action>
+  </Actions>
+</ActionCollection>

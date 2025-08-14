@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=hold_eraser
+X-Python-2-Compatible=false
+Name=Hold Eraser
+Comment=Press-and-hold shortcut that enables eraser only while held
